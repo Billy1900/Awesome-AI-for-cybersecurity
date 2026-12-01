@@ -107,6 +107,7 @@ Notable solutions include Next-Generation Firewall (NGFW),Web Application Firewa
 
 ## 9. AI Security Agents
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) — Open-source (GPL-3.0) autonomous AI pentest platform and MCP host with per-tech offensive sub-agents, Active Directory and Kubernetes coverage, 80+ tools, and an evidence trail per finding.
+- [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) - Open-source (Apache-2.0) scanner for MCP servers that agents connect to: source code in six languages, npm and PyPI packages, and live servers. It traces tool inputs to command, file and network sinks, flags servers reachable without authentication and poisoned tool descriptions, and reports what it could not check.
 - [EnigmAgent](https://github.com/Agnuxo1/EnigmAgent) — AI security agent for research infrastructure (pentest + blue team + CTF). 14+ specialized agent roles (Scientist, Pentester, SOC Analyst, Forensic Investigator) with zero-configuration deployment via Docker Compose.
 - [HOG3 Security](https://hog3.com/) - Continuous autonomous AI pentesting for applications, APIs, and infrastructure that proves attack paths and verifies remediation.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Open-source (Apache-2.0) local scanner for the skills, bundled scripts and MCP configs that AI agents install. Flags prompt injection, credential reads, remote-exec installs and persistence before install, with SARIF output, a GitHub Action and pull-request threat-model checks. Mostly rule-based.
