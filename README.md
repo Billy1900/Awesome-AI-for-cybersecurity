@@ -35,6 +35,7 @@ And here are some research papers:
 - [A survey of network anomaly detection techniques](https://www.gta.ufrj.br/~alvarenga/files/CPE826/Ahmed2016-Survey.pdf)
 - [Shallow and Deep Networks Intrusion Detection System: A Taxonomy and Survey](https://arxiv.org/abs/1701.02145v1)
 - [A Taxonomy and Survey of Intrusion Detection System Design Techniques, Network Threats and Datasets](https://arxiv.org/pdf/1806.03517v1.pdf)
+- [OLEG x402 Tools](https://x402.fored.id/) - 90+ pay-per-call DevSecOps, DNS/TLS, webhook security, JSON Schema, GitHub supply-chain & SEO audit APIs over Base USDC HTTP 402 and Streamable HTTP MCP (`/mcp`), plus a free 10s web security scan at [fored.id/audit](https://fored.id/audit).
 
 ## 3. Endpoint Protection
 If you deal with machine learning at endpoint layer, your solution may differ depending on the type of endpoint (e.g., workstation, server, container, cloud instance, mobile, PLC, IoT device).
