@@ -120,6 +120,7 @@ Notable solutions include Next-Generation Firewall (NGFW),Web Application Firewa
 - [Trent Agentic AI security](https://trent.ai) —  Continuously assesses AI agents, MCP servers, LLM and AI-native applications, and code shipped with AI coding tools, traces attack chains, and verifies proposed fixes landed.
 
 - [VibeShield](https://github.com/zColdWater/vibeshield-cli) — Passive pre-deploy security auditor CLI and zero-auth remote MCP server (`https://omnipulse-x402.appwrite.network/mcp`) scanning AI-generated web apps for leaked API keys, open Supabase RLS tables, exposed sourcemaps, and CORS/CSP misconfigurations.
+- [Vulnerability Exposure Analyzer](https://github.com/MRFrazer25/Vulnerability-Exposure-Analyzer) - Open-source (MIT) Streamlit app where a Cohere agent investigates a public IP, domain, CVE or software version through NVD, CISA KEV, EPSS, OSV.dev and Shodan. CVEs count as confirmed only when version ranges or distro backport data match, and code flags any claim in the AI report that the lookups do not support.
 
 ### 8.1 Book
 - [AI for Cybersecurity by Cylance(2017)](https://www.blackberry.com/us/en/forms/cylance/gated-content/introduction-to-ai-book?_ga=2.89683291.1595385041.1538052662-139740503.1538052662)
