@@ -132,5 +132,6 @@ Notable solutions include Next-Generation Firewall (NGFW),Web Application Firewa
 ### 8.2 Survey Paper
 - [Deep Learning Algorithms for Cybersecurity Applications: A Technological and Status Review](https://www.sciencedirect.com/science/article/pii/S1574013720304172)
 - [Machine Learning and Cybersecurity Hype and Reality](https://cset.georgetown.edu/publication/machine-learning-and-cybersecurity/)
+- [QuorumProof MCP & Verify](https://github.com/Quorum-Proof/quorumproof-verify) - Free, no-signup read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, `com.quorumproof/quorumproof-mcp`) for deterministic live DMARC/SPF/DNSSEC/CAA/MTA-STS domain security audits, paired with an MIT Python 3.10+ offline SHA-256/Ed25519 evidence-bundle verifier CLI.
 
 
